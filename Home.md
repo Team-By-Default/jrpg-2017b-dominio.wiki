@@ -2,7 +2,7 @@ Welcome to the jrpg-2017b-dominio wiki!
 
 # Asignar puntos de Skills:
 
-## Acá voy a definir el diagrama de metodos para la asignación de puntos. Tambien voy a dejar en claro como debería quedar:
+Acá voy a definir el diagrama de metodos para la asignación de puntos. Tambien voy a dejar en claro como debería quedar:
 
 ### _Dentro de la clase Personaje, tenemos varios metodos que se encargan de manejar el nivel y los puntos de experiencia:_
 
@@ -25,6 +25,9 @@ calcularPuntosDeMagia: Lo mismo que la anterior, pero con la inteligencia.
 (MadreDeTodo)aumentarDefensa: a la defensa le suma la defensa actual mas el bonus. Esto es un error, ya que cada vez que actualice la destreza(incluso aunque la haya bajado y vuelto a subir), ésta subirá. Preguntar al profe pero recomiendo que se aplique una logica similar a la de ataque y magia.
 
 De acá podemos sacar varias cosas: 
+
 -En ningun lugar se guardan los puntos de Skills, anotado en Issues.
+
 -La defensa, por culpa del mal diseño, aumenta desproporcionalmente. Siendo que la defensa se resta directamente del ataque enemigo, esto causa peleas sin daño.
+
 -Los atributos se modifican en dos lugares. Dado que dependen de las Skills, lo logico es que se modifiquen tras ajustar estas. Ademas, quitar el error de Defensa para eviar abuso.
