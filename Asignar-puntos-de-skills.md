@@ -1,5 +1,3 @@
-# Asignar puntos de Skills:
-
 Acá voy a definir el diagrama de metodos para la asignación de puntos. Tambien voy a dejar en claro como debería quedar:
 
 _Dentro de la clase Personaje, tenemos varios metodos que se encargan de manejar el nivel y los puntos de experiencia:_
